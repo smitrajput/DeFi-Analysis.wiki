@@ -1,6 +1,6 @@
 ## Analysis Metrics
 
-### P - Problem(s) it Solves.  
+### P - Problem(s) it Solves / Features.  
 ### T - Why traditional finance could not solve the problem(s)?  
 ### S - Solution.   
 ### D - Dev Tools available?  
