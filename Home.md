@@ -1,14 +1,9 @@
-# [Lending]()
-## 1. [Aave]()
-## 2. [Compound]()
-## 3. [Maker]()
-# [Trading]()
-## 1. [Bancor]()
-## 2. [Uniswap]()
-# [Payments]()
-# [Wallets]()
-# [Interfaces]()
-# [Infrastructure]()
-# [Analytics]()
+## Analysis Metrics
 
-  
+### P - Problem(s) it Solves.  
+### T - Why traditional finance could not solve the problem(s)?  
+### S - Solution.   
+### D - Dev Tools available?  
+### B - Business Model, Revenue. 
+### F - Stand-Out Factor.   
+### I - Improvements Needed (after a hands-on). 
