@@ -6,6 +6,7 @@
 ## [Trading]()
 ### 1. [Bancor]()
 ### 2. [Uniswap]()
+## [Passive Income](https://github.com/smitrajput/DeFi-Analysis/wiki/Passive-Income)
 ## [Payments]()
 ## [Wallets]()
 ## [Interfaces]()
