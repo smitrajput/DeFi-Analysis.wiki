@@ -1,0 +1,1 @@
+[Lending, Staking, Options, Mining, Liquidity](https://medium.com/the-defi-opportunity/passive-income-strategies-in-defi-995a702faea)
