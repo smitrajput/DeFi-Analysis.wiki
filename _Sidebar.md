@@ -8,7 +8,7 @@
 ### 2. [Uniswap]()
 ## [Passive Income](https://github.com/smitrajput/DeFi-Analysis/wiki/Passive-Income)
 ## [Payments]()
-## [Wallets]()
+## [Wallets](https://github.com/smitrajput/DeFi-Analysis/wiki/Wallets)
 ## [Interfaces]()
 ## [Infrastructure]()
 ## [Analytics]()
