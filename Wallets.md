@@ -20,5 +20,8 @@ faqs [here](https://www.argent.xyz/faq/)
 Important features - 
 - non-custodial 
 - Store, send and save; borrow, earn interest and invest. Enjoy decentralized apps in just a few taps - including MakerDAO, Compound, Set Protocol, Uniswap, Pool Together, and more. Made it as easy as using Whatsapp interacting with these protocols. 
+- [**Imp**] Can lock your wallet - If you lose your phone, or if you are worried someone knows the pin, you can lock the wallet using a guardian(can be a person or a device). No one can transact or change guardian during this period.
+    - you can also lock it using argent guard through a website. If this is used, cant unlock it before 5 days,
+      it is possible that the person might have access to your email too. 
 - can set up trusted contacts - can be used while recovery
 - Recovery - Easily recover access using your trusted contacts, hardware wallets (Ledger and Trezor), or even a MetaMask account. You'll never need a seed phrase again. - **Figure this out**. 
