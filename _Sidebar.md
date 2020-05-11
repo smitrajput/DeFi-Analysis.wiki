@@ -10,7 +10,7 @@
 ## [Payments]()
 ## [Wallets](https://github.com/smitrajput/DeFi-Analysis/wiki/Wallets)
 ## [Interfaces]()
-## [Infrastructure]()
+## [Infrastructure](https://github.com/smitrajput/DeFi-Analysis/wiki/Infrastructure)
 ## [Analytics]()
 ## [miscellaneous]()
 ### 1. [Pool Together]()
